@@ -1,50 +1,41 @@
 # AI Log
-<!--
-This file is your record of how you worked with AI (Gemini, ChatGPT, or Claude).
-Using AI is allowed. Hiding it is not. This log shows your instructor that YOU
-reviewed, understood, and made decisions about your code.
 
-WHEN to add an entry:
-- Every time you use AI to plan, write, explain, or debug a part of your app.
-- Add the entry right after that step works, BEFORE you commit. Don't write it all at the end.
+## Entry 1: December 1, 2026
+- **User story:** US1: View the interactive campus map
+- **What I asked:** I asked ChatGPT to help me connect my NBSC campus map to a real map.
+- **What the AI suggested:** It suggested using Leaflet.js and OpenStreetMap to display a real interactive map.
+- **What I changed or rejected, and why:** I decided to use Leaflet because it supports zooming, map markers, and interactive navigation.
+- **How I tested it:** I checked if the map displayed correctly and if zooming worked.
+- **What I learned:** I learned that Leaflet can be used to create interactive maps using JavaScript.
 
-HOW to write an entry:
-- Copy the template below and fill it in. Newest entry at the bottom.
-- Write in your own words. Short is fine, but be specific.
-- "What I changed or rejected" is the most important part. Even small changes count:
-  renaming a class, fixing a bug the AI made, simplifying code, or saying no to a suggestion.
-- If you used the AI's code exactly as given, write why it was okay and what you checked.
+## Entry 2: December 1, 2026
+- **User story:** US4: Search for a specific building
+- **What I asked:** I asked ChatGPT to help organize my campus locations and search functionality.
+- **What the AI suggested:** It suggested using a JavaScript array to store building names, categories, coordinates, and descriptions.
+- **What I changed or rejected, and why:** I used the suggested structure but kept the building names and information based on my NBSC campus map.
+- **How I tested it:** I checked whether the campus locations were displayed and could be searched.
+- **What I learned:** I learned how JavaScript arrays can store and organize multiple campus locations.
 
-TEMPLATE (copy from here):
+## Entry 3: December 1, 2026
+- **User story:** US2: Identify buildings using map markers
+- **What I asked:** I asked ChatGPT to help me display markers for different campus buildings.
+- **What the AI suggested:** It suggested using Leaflet markers to represent buildings and facilities on the map.
+- **What I changed or rejected, and why:** I adjusted the marker positions to match the locations on my NBSC campus layout.
+- **How I tested it:** I checked whether the markers appeared on the correct locations.
+- **What I learned:** I learned how map coordinates are used to position markers.
 
-## Entry [#]: [Date]
-- **User story:** [US# and short title]
-- **What I asked:** [Your prompt, or a short summary of it]
-- **What the AI suggested:** [1–2 sentences summarizing the AI's answer]
-- **What I changed or rejected, and why:** [Your decisions in your own words]
-- **How I tested it:** [Which acceptance criteria you checked, and whether each passed]
-- **What I learned:** [One new thing you now understand]
+## Entry 4: December 1, 2026
+- **User story:** US6: View building information
+- **What I asked:** I asked ChatGPT to help display information when a user selects a building marker.
+- **What the AI suggested:** It suggested using marker popups to show the building name and description.
+- **What I changed or rejected, and why:** I kept the popup feature because it makes the map easier to understand, and I used simple descriptions for each location.
+- **How I tested it:** I clicked different building markers and checked whether their information appeared.
+- **What I learned:** I learned how JavaScript events can respond to user clicks.
 
-EXAMPLE:
-
-## Entry 3: Nov 20, 2026
-- **User story:** US1: View today's menu
-- **What I asked:** "Show me how to display my menu array as cards on app.html."
-- **What the AI suggested:** A forEach loop that builds the cards with innerHTML.
-- **What I changed or rejected, and why:** Renamed `.item-card` to `.menu-card` to match
-  my CSS. The AI forgot the empty menu case, so I asked for a hint and added a
-  "No dishes today yet" message myself.
-- **How I tested it:** AC1.1 passed (cards show name, photo, price). AC1.3 passed
-  after my fix (empty message shows).
-- **What I learned:** forEach runs the same code once for every item in an array.
-
-Minimum of 5 meaningful AI logs.
--->
-
-## Entry 1: [Date]
-- **User story:**
-- **What I asked:**
-- **What the AI suggested:**
-- **What I changed or rejected, and why:**
-- **How I tested it:**
-- **What I learned:**
+## Entry 5: December 1, 2026
+- **User story:** US3: Zoom in and out of the campus map
+- **What I asked:** I asked ChatGPT to help configure the map zoom controls.
+- **What the AI suggested:** It suggested configuring Leaflet's zoom settings, including minimum and maximum zoom levels.
+- **What I changed or rejected, and why:** I adjusted the zoom levels to make the campus map easier to view without zooming too far away or too close.
+- **How I tested it:** I tested the zoom-in and zoom-out controls and checked whether the map remained usable.
+- **What I learned:** I learned how minimum and maximum zoom settings control the map's viewing range.

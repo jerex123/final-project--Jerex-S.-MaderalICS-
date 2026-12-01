@@ -19,18 +19,24 @@ Example:
 AC - Acceptance Criteria
 -->
 
-### Feature: 
-US1:
-- AC1.1: 
-- AC1.2: 
+### Feature: Interactive Campus Map & Facility Directory 
 
-### Feature: 
-US2:
-- AC2.1: 
-- AC2.2: 
+US1: As a new student or visitor, I want to view the NBSC campus map and facility details, so that I can see building layouts and opening hours. 
 
-### Feature: 
-US3:
-- AC3.1: 
-- AC3.2: 
+- AC1.1: Displays the campus map with visible facility markers upon loading. 
+
+- AC1.2:  Allows zooming in and out using the map's zoom controls. 
+
+### Feature: Location Search & Category Filtering 
+US2:  As a campus visitor, I want to search and filter locations by type, so that I can quickly find classrooms, offices, labs, libraries, or restrooms. 
+
+- AC2.1: Filters displayed facilities by selected category (classroom, offices, laboratories, library, restrooms, others) 
+ 
+- AC2.2:  Displays matching campus locations when typing into the search bar. 
+
+
+### Feature: Building Information
+US3: As a new student, I want to view the name, description, and available facilities of a selected building, so that I can understand its purpose before visiting it.
+- AC3.1: Given the campus map is displayed, when I click a building marker, then the website displays the building's name and description.
+- AC3.2: Given a building marker is selected, when its information appears, then I can see the available facilities of that building.
 
