@@ -17,21 +17,23 @@ US1: As a customer, I want to see today's menu with prices so that I can decide 
 US - User Story
 -->
 
-### Feature: 
+### Feature: Interactive Campus Map
 US1: As a new student, I want to view the interactive campus map so that I can familiarize myself with the NBSC campus.
 
 US2: As a visitor, I want to see building markers on the map so that I can identify important locations.
 
 US3: As a student, I want to zoom in and out of the map so that I can view campus locations more clearly.
 
-### Feature: 
+### Feature: Search and Building Selection
 US1: As a student, I want to search for a specific building so that I can quickly find its location.
 
 US2: As a visitor, I want to search for campus facilities so that I can easily locate places I need.
 
 US3: As a new student, I want to select a building marker so that I can see its information.
 
-### Feature:
+### Feature:Building Information and Navigation
+ID User Story
+US1 As a student, I 
 US1: As a student, I want to view building descriptions so that I can understand the purpose of each facility.
 
 US2: As a visitor, I want to view directions to a selected location so that I can find my destination more easily.
