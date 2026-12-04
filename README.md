@@ -29,4 +29,4 @@ An interactive campus map that allows users to search, locate, and view informat
 - Jerex S. Maderal – Project Developer / Web Designer
 
 ## Live Link
-https://github.com/jerex123/final-project--Jerex-S.-MaderalICS-.git
+https://jerex123.github.io/final-project--Jerex-S.-MaderalICS-/
